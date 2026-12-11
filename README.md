@@ -11,6 +11,6 @@ Chatgpt was used to translate the xv6 code into c code.
 
 # Results
 
-<img width="424" height="641" alt="image" src="https://github.com/user-attachments/assets/193c2682-3884-4873-86be-e238ea3567f3" />
+<img width="259" height="308" alt="image" src="https://github.com/user-attachments/assets/615c0055-b0de-42a9-9765-5ee729696d69" />
 
 The code changes between the two threads, printing its current loop iteration before swapping to the next thread. Based on how the schedule code is set up, if a third thread is created, it will print all of its iterations last since the thread searching goes from the smallest index to the largest index. (It will never reach the third thread until thread one and two are complete. 
